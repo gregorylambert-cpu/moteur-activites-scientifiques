@@ -1,12 +1,7 @@
-# Moteur INRAE – ressources de médiation scientifique
+# Moteur de recherche des ressources de médiation INRAE
 
-Déploiement GitHub Pages : publier `index.html` à la racine du dépôt.
+Déploiement GitHub Pages : placer `index.html` à la racine du dépôt.
 
-Le filtre « Centre INRAE » reprend les 18 centres de recherche figurant sur la page officielle
-https://www.inrae.fr/nous-connaitre/organigramme (consultée le 27 novembre 2026).
+Cette version intègre le référentiel des 18 centres INRAE et l’affichage progressif des résultats par lots de 10. Les dix premiers résultats conservent la diversification des formats ; les suivants reprennent le classement global par pertinence.
 
-Une option distincte « National / multi-centres » est conservée pour les ressources qui ne sont
-pas rattachées à un centre unique. Les ressources rattachées à plusieurs centres peuvent être
-retrouvées depuis chacun des centres concernés.
-
-Corpus : 672 ressources.
+Corpus : 622 ressources actives (672 notices d’origine − 11 exclusions initiales − 23 portails écartés − 16 doublons). Le détail est dans le classeur `corpus_INRAE_622_final.xlsx`.
